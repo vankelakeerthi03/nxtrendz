@@ -1,0 +1,7 @@
+env/
+.vscode/
+__pyvhe__/
+*.pyc
+db.sqllite3
+data/
+.env
